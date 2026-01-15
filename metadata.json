@@ -1,0 +1,5 @@
+{
+  "name": "교실 만능 도구함 (Classroom Toolkit)",
+  "description": "교실에서 유용하게 사용할 수 있는 QR 생성기, 랜덤 뽑기, 타이머, 주사위 기능을 갖춘 올인원 앱입니다.",
+  "requestFramePermissions": []
+}
